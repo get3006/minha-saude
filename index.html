@@ -20,6 +20,36 @@ input,select{min-width:0;max-width:100%}
 html:not([data-theme=dark]),html:not([data-theme=dark]) body{background:#e6e9ee}
 html:not([data-theme=dark]) .targetHero,html:not([data-theme=dark]) .targetRing>div{background:#fff}
 html:not([data-theme=dark]) .targetKpis>div{background:#f2f4f7}
+</style><style id="v15">
+html #bodyPageGrid .tile.blue[style]{background:#0d739e;color:#fff}
+html #bodyPageGrid .tile.mint[style]{background:#12806a;color:#fff}
+html #bodyPageGrid .tile.cream[style]{background:#9c6f00;color:#fff}
+html #bodyPageGrid .tile.pink[style]{background:#c2540a;color:#fff}
+html #bodyPageGrid .tile.lav[style]{background:#5b2fb5;color:#fff}
+html #bodyPageGrid .tile.lightbrown[style]{background:#70401f;color:#fff}
+#bodyPageGrid .tile *{color:#fff}
+#bodyPageGrid .tile .cmp{display:inline-block;margin-top:4px}
+#bodyPageGrid .tile .cmp.good,#bodyPageGrid .tile .cmp.bad{background:#fff;border-radius:8px;padding:2px 7px}
+#bodyPageGrid .tile .cmp.good{color:#13713a}#bodyPageGrid .tile .cmp.bad{color:#b3261e}
+#bodyPageGrid .tile span[style*=background]{border:1.5px solid #fff}
+html #home .bodyDetails>div{background:#9c6f00;color:#fff}
+html #home .bodyDetails>div:last-child{background:#70401f}
+html #home .bodyDetails>div :is(.eyebrow,strong,small){color:#fff}
+#home .bodyDetails small span{border:1.5px solid #fff}
+/* plano semanal */
+html .weekTable{border-collapse:separate;border-spacing:0 7px;font-variant-numeric:tabular-nums}
+html .card .weekTable th{background:#1c2f57;color:#fff;font-size:11px;padding:11px 6px;border-bottom:4px solid var(--c)}
+.weekTable th:nth-child(1){--c:#9b6cff}.weekTable th:nth-child(2){--c:#38c6f4}.weekTable th:nth-child(3),.weekTable th:nth-child(4){--c:#ff9f43}.weekTable th:nth-child(5){--c:#35d07f}
+html .card .weekTable th:first-child{border-radius:12px 0 0 12px}html .card .weekTable th:last-child{border-radius:0 12px 12px 0}
+html .weekTable td{background:#f2f4f8;border:0;padding:10px 6px;font-size:12px}
+html .weekTable td:first-child{border-radius:12px 0 0 12px;font-size:10px}html .weekTable td:first-child b{font-size:14px;color:#7c4ddb}
+html .weekTable td:last-child{border-radius:0 12px 12px 0;color:#14884a;font-weight:800}
+html .weekTable tbody tr.current td{background:#dbe8ff;box-shadow:inset 0 2px #3179e9,inset 0 -2px #3179e9}
+html[data-theme=dark] .weekTable td{background:#1a3876}
+html[data-theme=dark] .weekTable td:first-child b{color:#c3a6ff}
+html[data-theme=dark] .weekTable td:last-child{color:#65dc90}
+html[data-theme=dark] .weekTable tbody tr.current td{background:#28519f}
+html .weekTable td.empty{border-radius:12px;color:#72869b;font-weight:400;text-align:center}
 </style></head><body><main class="shell"><header class="top"><div><div class="brand">GET FIT</div><h1>Minha Saúde</h1></div><button class="avatar" id="settingsTop" aria-label="Definições">⚙️</button></header><div class="date" id="todayDate"></div>
 <section id="home" class="page active"><div class="monthCard"><div class="row"><div><div class="eyebrow">RESUMO DO MÊS</div><h2 id="monthTitle"></h2><p class="muted">Distância, água e exercício</p></div><svg width="112" height="40" viewBox="0 0 112 40" role="img" aria-label="Passos, água e exercício" style="flex:none"><circle cx="18" cy="20" r="18" fill="#fa114f"/><circle cx="56" cy="20" r="18" fill="#00d5ee"/><circle cx="94" cy="20" r="18" fill="#a6ff00"/><g fill="#fff"><ellipse cx="13" cy="17" rx="4" ry="7" transform="rotate(-12 13 17)"/><circle cx="15" cy="28" r="3"/><ellipse cx="23" cy="13" rx="4" ry="7" transform="rotate(12 23 13)"/><circle cx="21" cy="24" r="3"/><path d="M56 8C51 16 47 20 47 25a9 9 0 0 0 18 0c0-5-4-9-9-17Z"/></g><path d="M87 20h14M86 13v14M102 13v14M82 16v8M106 16v8" stroke="#06122e" stroke-width="3.5" stroke-linecap="round"/></svg></div><div class="monthBody"><div class="monthlyRings" id="monthlyRings"><div class="ringMiddle"><div class="ringInner"><span>✦</span></div></div></div><div class="monthLegend" id="monthLegend"></div></div></div><div class="sectionHead"><h2>Visão geral</h2><button class="smallbtn" data-open="daily">+ Registar</button></div><div class="grid" id="overviewGrid"></div><div class="sectionHead"><h2>My Body</h2><button class="smallbtn" data-open="body">+ Medidas</button></div><div class="myBodyCard"><div class="row"><div><div class="eyebrow">⚖️ PESO ATUAL</div><div class="bodyWeight" id="bodyMainWeight">—</div><div class="bodySub" id="bodyWeightMeta"></div></div><span style="font-size:30px">⚖️</span></div><div class="progress"><i id="goalBar"></i></div><div class="bodySub" id="goalHint"></div><div class="bodyFacts" id="bodyFacts"></div><div class="bodyDetails"><div><div class="eyebrow">🧬 Gordura corporal</div><strong id="bodyFat">—</strong><small id="fatGoalLabel"></small></div><div><div class="eyebrow">📐 IMC atual</div><strong id="bodyBmi">—</strong><small id="bmiLabel"></small></div></div><p class="muted" id="bodyExtra"></p></div></section>
 <section id="activity" class="page"><div class="sectionHead"><h2>Atividade e hábitos</h2><button class="smallbtn" data-open="daily">+ Registo</button></div><div class="periodPicker" data-kind="activity"><div class="periodTabs"><button class="selected" data-period="day">Dia</button><button data-period="week">Semana</button><button data-period="month">Mês</button><button data-period="year">Ano</button></div><div class="periodNav"><button data-shift="-1">‹</button><label class="periodDate"><strong id="activityPeriodLabel"></strong><span aria-hidden="true">📅</span><input type="date" id="activityAnchor" aria-label="Selecionar data"></label><button data-shift="1" aria-label="Seguinte">›</button></div></div><p class="muted">Médias diárias para passos, água, calorias, calorias queimadas, sono e exercício; totais para distância e jejum.</p><div class="grid" id="activityGrid"></div><details class="card historyDisclosure"><summary>Histórico de registos <span class="chevron">⌄</span></summary><div class="historyContent" id="dailyHistory"></div></details></section>
